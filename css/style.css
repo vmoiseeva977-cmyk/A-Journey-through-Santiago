@@ -1,0 +1,81 @@
+
+/* Общие настройки страницы */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f2eb;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Верхняя часть сайта */
+header {
+    background-color: #37eeff;
+    color: rgb(48, 47, 47);
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin: 5px 0 15px;
+}
+
+/* Меню навигации */
+nav a {
+    color: rgb(33, 32, 32);
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Основное содержимое */
+main {
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+section {
+    background-color: white;
+    padding: 22px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #333b8b;
+    margin-top: 0;
+}
+
+/* Изображения */
+section img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    display: block;
+    margin: 15px auto 0;
+    border-radius: 6px;
+}
+
+/* Нижняя часть сайта */
+footer {
+    background-color: #37eeff;
+    color: rgb(32, 30, 30);
+    text-align: center;
+    padding: 12px;
+    margin-top: 30px;
+}
