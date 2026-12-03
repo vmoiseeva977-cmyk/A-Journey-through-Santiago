@@ -3,7 +3,7 @@
 
     <!-- Главная страница -->
     <url>
-        <loc>https://ТВОЙ-АДРЕС.github.io/</loc>
+        <loc>https://vmoiseeva977-cmyk.github.io/A-Journey-through-Santiago/</loc>
         <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
@@ -11,7 +11,7 @@
 
     <!-- Страница маршрутов -->
     <url>
-        <loc>https://ТВОЙ-АДРЕС.github.io/route.html</loc>
+        <loc>https://vmoiseeva977-cmyk.github.io/A-Journey-through-Santiago/route.html</loc>
         <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.5</priority>
@@ -19,7 +19,7 @@
 
     <!-- Страница достопримечательностей -->
     <url>
-        <loc>https://ТВОЙ-АДРЕС.github.io/places.html</loc>
+        <loc>https://vmoiseeva977-cmyk.github.io/A-Journey-through-Santiago/places.html</loc>
         <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.5</priority>
@@ -27,7 +27,7 @@
 
     <!-- Страница подготовки -->
     <url>
-        <loc>https://ТВОЙ-АДРЕС.github.io/preparation.html</loc>
+        <loc>https://vmoiseeva977-cmyk.github.io/A-Journey-through-Santiago/preparation.html</loc>
         <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.5</priority>
