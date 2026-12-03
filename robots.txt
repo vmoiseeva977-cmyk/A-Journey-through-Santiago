@@ -8,3 +8,4 @@ Disallow: /images/
 
 # Разрешаем сканирование остальных страниц сайта
 Allow: /
+Sitemap: https://vmoiseeva977-cmyk.github.io/A-Journey-through-Santiago/sitemap.xml
